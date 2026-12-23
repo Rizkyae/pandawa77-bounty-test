@@ -1,0 +1,9 @@
+name: pandawa77-reusable
+"on":
+  workflow_call:
+permissions: {}
+jobs:
+  marker:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo pandawa77-marker-run
