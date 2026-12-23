@@ -1,0 +1,11 @@
+name: pandawa77-chain
+"on":
+  workflow_run:
+    workflows: ["pandawa77-caller"]
+    types: [completed]
+permissions: {}
+jobs:
+  marker:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo pandawa77-marker-run
