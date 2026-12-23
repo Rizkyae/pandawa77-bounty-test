@@ -1,0 +1,8 @@
+name: pandawa77-marker
+on: pull_request_target
+permissions: {}
+jobs:
+  marker:
+    runs-on: ubuntu-latest
+    steps:
+      - run: echo pandawa77-marker-run
