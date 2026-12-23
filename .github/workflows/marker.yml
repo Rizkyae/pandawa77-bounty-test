@@ -1,5 +1,5 @@
 name: pandawa77-marker
-on: pull_request_target
+"on": pull_request_target
 permissions: {}
 jobs:
   marker:
